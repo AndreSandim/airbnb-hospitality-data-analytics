@@ -1,0 +1,10 @@
+id,name,neighborhood,room_type,price,minimum_nights,number_of_reviews,review_scores_rating,season
+201,Pousada Recanto Cocanha - Standard,Cocanha,Private room,320.00,1,58,4.8,Low
+202,Pousada Recanto Cocanha - Standard,Cocanha,Private room,680.00,2,58,4.8,High
+203,Suíte Familiar Martim de Sá,Martim de Sá,Private room,220.00,1,114,4.9,Low
+204,Suíte Familiar Martim de Sá,Martim de Sá,Private room,540.00,3,114,4.9,High
+205,Chalé Vista Mar Prainha,Prainha,Entire home/apt,450.00,2,32,4.6,Low
+206,Chalé Vista Mar Prainha,Prainha,Entire home/apt,890.00,3,32,4.6,High
+207,Suíte Econômica Centro Caraguá,Centro,Private room,150.00,1,12,4.1,Low
+208,Apartamento Praia das Palmeiras,Palmeiras,Entire home/apt,280.00,2,25,4.4,Low
+209,Apartamento Praia das Palmeiras,Palmeiras,Entire home/apt,590.00,2,25,4.4,High
